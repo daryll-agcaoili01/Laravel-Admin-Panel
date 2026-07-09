@@ -12,10 +12,9 @@ class PositionForm
         return $schema
             ->components([
                 TextInput::make('poll.title')
-                    ->label("Poll")
-                    ->searchable()
-                    ->sortable()
-                    ->required(),
+                    ->label("Poll"),
+                    // ->sortable(),
+                    // ->required(),
                     // ->numeric(),
                 TextInput::make('name')
                     ->required(),

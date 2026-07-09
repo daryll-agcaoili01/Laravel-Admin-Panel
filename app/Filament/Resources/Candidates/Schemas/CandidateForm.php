@@ -13,12 +13,12 @@ class CandidateForm
         return $schema
             ->components([
                 TextInput::make('poll.title')
-                ->label("Poll")
-                ->required(),
+                ->label("Poll"),
+                // ->required(),
                 // ->numeric(),
                 TextInput::make('position.name')
-                ->label("Position")
-                    ->required(),
+                ->label("Position"),
+                    // ->required(),
                     // ->numeric(),
                 TextInput::make('name')
                     ->required(),
