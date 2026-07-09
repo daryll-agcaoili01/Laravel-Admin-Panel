@@ -16,6 +16,7 @@ class RecentVotesTable extends TableWidget
     // protected static ?string $maxHeight = '280px';
     protected int|string|array $columnSpan = [
     'default' => 1,
+    'md' => 3,
     'lg' => 3,
 ];
     public function table(Table $table): Table

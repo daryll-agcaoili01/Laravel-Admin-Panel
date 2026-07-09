@@ -11,7 +11,7 @@ class MyPolls extends Widget
     protected ?string $maxHeight = '280px';
     protected int|string|array $columnSpan = [
     'default' => 1,
-    'md' =>2,
+    'md' =>3,
     'lg' => 3,
 ];
 protected function getOptions(): array

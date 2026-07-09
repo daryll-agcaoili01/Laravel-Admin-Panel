@@ -1,7 +1,7 @@
 <x-filament-widgets::widget>
     <x-filament::section heading="Quick Actions">
 
-        <div class="grid grid-cols-4 gap-4 bg-red-500">
+        <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4 bg-red-500">
 
             <x-filament::button
                 tag="a"

@@ -7,7 +7,11 @@ use Filament\Widgets\ChartWidget;
 class VotesChart extends ChartWidget
 {
     protected ?string $maxHeight = '280px';
-        protected int|string|array $columnSpan = 2;
+        protected int|string|array $columnSpan = [
+        'default' => 1,
+        'md' =>3,
+        'lg' => 3,
+      ];
      protected ?string $heading = 'Votes Chart';
 
      protected function getOptions(): array

@@ -16,10 +16,15 @@ class Dashboard extends BaseDashboard
         ];
     }
 
-    public function getWidgets(): array
+    public function getHeaderWidgets(): array
     {
         return [
             \App\Filament\Widgets\PollOverview::class,
+        ];
+    }
+        public function getWidgets(): array
+    {
+        return [
             \App\Filament\Widgets\MyPolls::class,
             \App\Filament\Widgets\VotesChart::class,
             \App\Filament\Widgets\RecentVotesTable::class,

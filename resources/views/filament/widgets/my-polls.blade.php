@@ -13,7 +13,7 @@
     };
 @endphp
 
-<div class="flex items-center justify-between w-full">
+<div class="flex md:flex lg:flex items-center justify-between w-full">
 
     <div class="flex items-center gap-4 flex-1 min-w-0">
 
